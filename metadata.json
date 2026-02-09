@@ -1,0 +1,7 @@
+{
+  "name": "CareLink",
+  "description": "An AI-powered healthcare timeline application that helps patients and doctors track health conditions visually over time with Gemini-powered multimodal analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
